@@ -18,10 +18,10 @@
     "analyze:openrouter": "node bin/cli.js analyze --model=fast --provider=openrouter",
     "analyze:basic": "node bin/cli.js analyze --model=fast",
     "demo": "node dev-server.js",
-    "dev:web": "node dev-server.js",
-    "dev": "node --watch index.js",
-    "dev:scraper": "node --watch scraper-server.js",
-    "start:scraper": "node scraper-server.js",
+    "dev:web": "node init && node dev-server.js",
+    "dev": "node init && node --watch index.js",
+    "dev:scraper": "node init && node --watch scraper-server.js",
+    "start:scraper": "node init && node scraper-server.js",
     "test": "node --test test/*.test.js",
     "lint": "for f in index.js topic-analysis.js places-api.js analyze.js bin/cli.js bin/commands/*.js lib/*.js test/*.js api/*.js dev-server.js scraper-server.js; do [ -f \"$f\" ] && node --check \"$f\"; done",
     "test:captcha": "node test-captcha.js",
@@ -71,7 +71,7 @@
     "three": "^0.185.1"
   },
   "devDependencies": {
-    "@types/node": "^20.10.4"
+    "@types/node": "^26.6.5"
   },
   "optionalDependencies": {
     "puppeteer": "^21.6.1",
