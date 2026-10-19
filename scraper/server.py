@@ -20,6 +20,8 @@ from flask import Flask, Response, request, stream_with_context
 from googlemaps import GoogleMapsScraper
 from selenium.webdriver.common.by import By
 
+import utils.transport
+import utils.session
 PORT = int(os.environ.get("PORT", 8080))
 SCRAPER_API_KEY = os.environ.get("SCRAPER_API_KEY", "")
 VERSION = "1.9.0"
