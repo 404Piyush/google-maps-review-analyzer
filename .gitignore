@@ -4,7 +4,6 @@ output/intermediate-analysis.json
 output/analysis-report.md
 output/screenshots/
 proxies.txt
-.env
 .url-cache.json
 reviews.txt
 *.log
@@ -16,3 +15,4 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
+config.bat
